@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="技能匣">
+  <rect width="32" height="32" fill="#f3eee4"/>
+  <rect x="3" y="3" width="26" height="26" fill="#b8432f"/>
+  <g transform="translate(16 16) scale(0.021028 -0.021028) translate(-523.00 -374.00)">
+    <path fill="#f3eee4" d="M598 15Q559 19 520 15Q523 87 523 159V261H344V197H272V659H834V197H763V261H594V159Q594 87 598 15ZM594 316H763V428H594ZM523 316V428H344V316ZM594 483H763V604H594ZM523 483V604H344V483ZM964 802Q961 775 964 748Q912 750 859 750H138V-4H981V-54H66L65 800H859Q912 800 964 802Z"/>
+  </g>
+</svg>
