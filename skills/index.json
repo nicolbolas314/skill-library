@@ -5,38 +5,99 @@
   "instructions": "读取 skills 数组。只根据 description 选择最匹配当前请求的一项，再读取 path 指向的 SKILL.md 并严格遵守。没有匹配项就正常回答，不要勉强套用，也不要一次加载全部技能。",
   "skills": [
     {
+      "slug": "anti-slop",
+      "title": "去 AI 味",
+      "description": "当用户要做落地页、仪表盘、品牌页，或说界面太像模板、去 AI 味、AI slop、generic 时使用。不要用于游戏玩法、接口、登录，也不要代替已有设计系统。",
+      "tags": [
+        "界面",
+        "设计"
+      ],
+      "path": "skills/anti-slop/SKILL.md"
+    },
+    {
       "slug": "code-review",
       "title": "代码审查",
       "description": "当用户要求审查代码、找 bug、看安全问题或评估一次改动能不能合并时使用。",
-      "tags": ["代码", "审查"],
+      "tags": [
+        "代码",
+        "审查"
+      ],
       "path": "skills/code-review/SKILL.md"
+    },
+    {
+      "slug": "design-principles",
+      "title": "设计原则",
+      "description": "当当前仓库还没有判断标准，需要从提交和被改掉的方案里提炼长期有效的设计原则时使用。用户已经指定改哪个文件时不要用。",
+      "tags": [
+        "判断",
+        "原则"
+      ],
+      "path": "skills/design-principles/SKILL.md"
+    },
+    {
+      "slug": "elemental-agent",
+      "title": "元素技能",
+      "description": "当需要先判断再动手：从仓库历史提炼设计原则、写出可测量的项目目标、用实证决定新需求做不做时使用。用户已经要求直接改代码、修 bug 或按规格实现时不要用。",
+      "tags": [
+        "判断"
+      ],
+      "path": "skills/elemental-agent/SKILL.md"
+    },
+    {
+      "slug": "empirical-research",
+      "title": "实证研究",
+      "description": "当来了新需求或新想法，需要先对照设计原则和项目目标，再用最小实验决定做不做时使用。用户说「就按这个实现」时不要用。",
+      "tags": [
+        "判断",
+        "需求"
+      ],
+      "path": "skills/empirical-research/SKILL.md"
     },
     {
       "slug": "meeting-notes",
       "title": "会议纪要",
       "description": "当用户给出会议记录、聊天或口述，并要求整理成可以发出去的纪要时使用。",
-      "tags": ["会议", "写作"],
+      "tags": [
+        "会议",
+        "写作"
+      ],
       "path": "skills/meeting-notes/SKILL.md"
     },
     {
       "slug": "polish-zh",
       "title": "中文润色",
       "description": "当用户要求润色、改写或压缩中文，并且要保持原意时使用。",
-      "tags": ["写作"],
+      "tags": [
+        "写作"
+      ],
       "path": "skills/polish-zh/SKILL.md"
+    },
+    {
+      "slug": "project-goals",
+      "title": "项目目标",
+      "description": "当目标还是「优化一下」或「做得更好」，需要写成可测量的核心指标和模块子目标时使用。指标和验收标准已经写明时不要用。",
+      "tags": [
+        "判断",
+        "目标"
+      ],
+      "path": "skills/project-goals/SKILL.md"
     },
     {
       "slug": "task-breakdown",
       "title": "任务拆解",
       "description": "当用户有一个模糊目标，需要拆成步骤、依赖和完成标准时使用。",
-      "tags": ["规划"],
+      "tags": [
+        "规划"
+      ],
       "path": "skills/task-breakdown/SKILL.md"
     },
     {
       "slug": "translate-review",
       "title": "翻译校对",
       "description": "当用户要求中英互译，或校对一段翻译是否准确、自然时使用。",
-      "tags": ["翻译"],
+      "tags": [
+        "翻译"
+      ],
       "path": "skills/translate-review/SKILL.md"
     }
   ]
