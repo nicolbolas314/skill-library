@@ -1,11 +1,18 @@
 # 技能匣
 
-个人 AI 技能库。每个技能是一个目录里的 `SKILL.md`，索引在 [`skills/index.json`](skills/index.json)。
+这个仓库是给 AI 用的技能库。先读完这一页，再决定要不要打开某一项技能。不要把所有 `SKILL.md` 一次读进上下文。
 
-把下面这段交给能联网的 AI，它就会按需调用，而不是把整库塞进上下文：
+## 怎么用
+
+1. 读取索引 [`skills/index.json`](https://raw.githubusercontent.com/nicolbolas314/skill-library/main/skills/index.json)。
+2. 只看每一项的 `description`，选出最匹配当前请求的一个技能。`description` 是触发条件，不是介绍。
+3. 只读取该项的 `path`，也就是 `skills/<调用名>/SKILL.md`，然后严格按正文做。正文里写了「不要用」的情况，同样要停。
+4. 没有匹配就正常回答，不要勉强套用。
+
+把下面这段交给任何能联网的 AI 即可：
 
 ```text
-你有一个技能库。回答前先读取索引，只根据 description 选择最匹配的一项，再读取对应 SKILL.md 并严格遵守。没有匹配就正常回答。
+你有一个技能库。回答前先读取索引，只根据 description 选择最匹配的一项，再读取对应 SKILL.md 并严格遵守。没有匹配就正常回答，不要一次把所有技能读进来。
 
 索引：https://raw.githubusercontent.com/nicolbolas314/skill-library/main/skills/index.json
 ```
@@ -21,7 +28,13 @@
 | 实证研究 | `empirical-research` | 当来了新需求或新想法，需要先对照设计原则和项目目标，再用最小实验决定做不做时使用。用户说「就按这个实现」时不要用。 |
 | 项目目标 | `project-goals` | 当目标还是「优化一下」或「做得更好」，需要写成可测量的核心指标和模块子目标时使用。指标和验收标准已经写明时不要用。 |
 
-## 文件格式
+## 文件在哪
+
+- 索引：[`skills/index.json`](skills/index.json)
+- 一项技能：`skills/<调用名>/SKILL.md`
+- 调用名只用小写英文、数字和连字符
+
+## 自己加一项
 
 ```markdown
 ---
@@ -35,4 +48,4 @@ tags: [标签]
 具体指令……
 ```
 
-`name` 是调用名，只用小写英文、数字和连字符。`description` 决定 AI 会不会选中它。
+加完以后把这一项写进 `skills/index.json`。AI 只看索引，不扫描目录。
