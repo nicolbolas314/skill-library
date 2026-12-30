@@ -1,12 +1,43 @@
 {
+  "name": "技能匣",
+  "version": 1,
+  "repository": "https://github.com/nicolbolas314/skill-library",
+  "instructions": "读取 skills 数组。只根据 description 选择最匹配当前请求的一项，再读取 path 指向的 SKILL.md 并严格遵守。没有匹配项就正常回答，不要勉强套用，也不要一次加载全部技能。",
   "skills": [
     {
-      "slug": "anti-slop",
-      "name": "anti-slop",
-      "display_name": "去 AI 味",
-      "path": "skills/anti-slop/SKILL.md",
-      "invoke": "$anti-slop",
-      "description": "做落地页、仪表盘、品牌页或改已有界面时，先写清具体意图，再按概念、结构、外观去掉 AI 模板感。"
+      "slug": "code-review",
+      "title": "代码审查",
+      "description": "当用户要求审查代码、找 bug、看安全问题或评估一次改动能不能合并时使用。",
+      "tags": ["代码", "审查"],
+      "path": "skills/code-review/SKILL.md"
+    },
+    {
+      "slug": "meeting-notes",
+      "title": "会议纪要",
+      "description": "当用户给出会议记录、聊天或口述，并要求整理成可以发出去的纪要时使用。",
+      "tags": ["会议", "写作"],
+      "path": "skills/meeting-notes/SKILL.md"
+    },
+    {
+      "slug": "polish-zh",
+      "title": "中文润色",
+      "description": "当用户要求润色、改写或压缩中文，并且要保持原意时使用。",
+      "tags": ["写作"],
+      "path": "skills/polish-zh/SKILL.md"
+    },
+    {
+      "slug": "task-breakdown",
+      "title": "任务拆解",
+      "description": "当用户有一个模糊目标，需要拆成步骤、依赖和完成标准时使用。",
+      "tags": ["规划"],
+      "path": "skills/task-breakdown/SKILL.md"
+    },
+    {
+      "slug": "translate-review",
+      "title": "翻译校对",
+      "description": "当用户要求中英互译，或校对一段翻译是否准确、自然时使用。",
+      "tags": ["翻译"],
+      "path": "skills/translate-review/SKILL.md"
     }
   ]
 }

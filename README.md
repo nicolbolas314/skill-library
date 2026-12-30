@@ -1,25 +1,37 @@
-# skill-library
+# 技能匣
 
-技能匣。索引在 [skills/index.json](skills/index.json)。每个技能是 `skills/<slug>/SKILL.md`。
+个人 AI 技能库。每个技能是一个目录里的 `SKILL.md`，索引在 [`skills/index.json`](skills/index.json)。
 
-## 已收录
+把下面这段交给能联网的 AI，它就会按需调用，而不是把整库塞进上下文：
 
-| 技能 | 调用 | 做什么 |
+```text
+你有一个技能库。回答前先读取索引，只根据 description 选择最匹配的一项，再读取对应 SKILL.md 并严格遵守。没有匹配就正常回答。
+
+索引：https://raw.githubusercontent.com/nicolbolas314/skill-library/main/skills/index.json
+```
+
+## 当前技能
+
+| 技能 | 调用名 | 何时使用 |
 | --- | --- | --- |
-| [anti-slop](skills/anti-slop/SKILL.md) | `$anti-slop` | 做界面或改界面之前，先写清具体意图，再按概念、结构、外观去掉 AI 味 |
+| 代码审查 | `code-review` | 当用户要求审查代码、找 bug、看安全问题或评估一次改动能不能合并时使用。 |
+| 会议纪要 | `meeting-notes` | 当用户给出会议记录、聊天或口述，并要求整理成可以发出去的纪要时使用。 |
+| 中文润色 | `polish-zh` | 当用户要求润色、改写或压缩中文，并且要保持原意时使用。 |
+| 任务拆解 | `task-breakdown` | 当用户有一个模糊目标，需要拆成步骤、依赖和完成标准时使用。 |
+| 翻译校对 | `translate-review` | 当用户要求中英互译，或校对一段翻译是否准确、自然时使用。 |
 
-## 在 Codex 里用
+## 文件格式
 
-把整个技能目录复制过去，目录名保持 `anti-slop`：
+```markdown
+---
+name: code-review
+description: 当用户要求审查代码、找缺陷或评估改动风险时使用。
+tags: [代码, 审查]
+---
 
-```text
-skills/anti-slop  →  ~/.agents/skills/anti-slop
+# 代码审查
+
+具体指令……
 ```
 
-只在某一个仓库里用，就放到该仓库的 `.agents/skills/anti-slop`。然后输入 `$anti-slop`，或在 `/skills` 里选「去 AI 味」。列表里还没有的话，重启一次 Codex。
-
-也可以：
-
-```text
-npx skills add nicolbolas314/skill-library --skill anti-slop
-```
+`name` 是调用名，只用小写英文、数字和连字符。`description` 决定 AI 会不会选中它。
