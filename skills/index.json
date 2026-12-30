@@ -1,0 +1,12 @@
+{
+  "skills": [
+    {
+      "slug": "anti-slop",
+      "name": "anti-slop",
+      "display_name": "去 AI 味",
+      "path": "skills/anti-slop/SKILL.md",
+      "invoke": "$anti-slop",
+      "description": "做落地页、仪表盘、品牌页或改已有界面时，先写清具体意图，再按概念、结构、外观去掉 AI 模板感。"
+    }
+  ]
+}

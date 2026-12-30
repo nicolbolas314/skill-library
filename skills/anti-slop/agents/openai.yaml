@@ -1,0 +1,7 @@
+interface:
+  display_name: "去 AI 味"
+  short_description: "做界面前先写清意图，再按概念、结构、外观去掉模板感"
+  default_prompt: "用 $anti-slop。先判断是新做、改现成稿，还是只把平的区块做实。不要先换颜色。"
+
+policy:
+  allow_implicit_invocation: true
