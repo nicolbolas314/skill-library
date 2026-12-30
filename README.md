@@ -51,8 +51,8 @@ tags: [标签]
 
 加完以后把这一项写进 `skills/index.json`。AI 只看索引，不扫描目录。
 
-## 安装版
+## 直接下载
 
-给人用的软件在 [`app/`](app/)。那不是技能。AI 不要打开 `app/`，也不要把它当成一项技能。
+下这一个文件，用浏览器打开就能用，不用安装环境：[skill-box.html](https://github.com/nicolbolas314/skill-library/releases/latest/download/skill-box.html)。
 
-仓库里没有单独的安装包。发布之后，在浏览器里打开这个软件，用右上角「安装」装到电脑或手机主屏幕。技能仍然只在 `skills/`。
+那不是技能。AI 不要打开这个文件，也不要读取 [`app/`](app/)。`app/` 是同一套软件的源代码。技能仍然只在 `skills/`。
