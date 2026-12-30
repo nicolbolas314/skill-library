@@ -15,16 +15,6 @@
       "path": "skills/anti-slop/SKILL.md"
     },
     {
-      "slug": "code-review",
-      "title": "代码审查",
-      "description": "当用户要求审查代码、找 bug、看安全问题或评估一次改动能不能合并时使用。",
-      "tags": [
-        "代码",
-        "审查"
-      ],
-      "path": "skills/code-review/SKILL.md"
-    },
-    {
       "slug": "design-principles",
       "title": "设计原则",
       "description": "当当前仓库还没有判断标准，需要从提交和被改掉的方案里提炼长期有效的设计原则时使用。用户已经指定改哪个文件时不要用。",
@@ -54,25 +44,6 @@
       "path": "skills/empirical-research/SKILL.md"
     },
     {
-      "slug": "meeting-notes",
-      "title": "会议纪要",
-      "description": "当用户给出会议记录、聊天或口述，并要求整理成可以发出去的纪要时使用。",
-      "tags": [
-        "会议",
-        "写作"
-      ],
-      "path": "skills/meeting-notes/SKILL.md"
-    },
-    {
-      "slug": "polish-zh",
-      "title": "中文润色",
-      "description": "当用户要求润色、改写或压缩中文，并且要保持原意时使用。",
-      "tags": [
-        "写作"
-      ],
-      "path": "skills/polish-zh/SKILL.md"
-    },
-    {
       "slug": "project-goals",
       "title": "项目目标",
       "description": "当目标还是「优化一下」或「做得更好」，需要写成可测量的核心指标和模块子目标时使用。指标和验收标准已经写明时不要用。",
@@ -81,24 +52,6 @@
         "目标"
       ],
       "path": "skills/project-goals/SKILL.md"
-    },
-    {
-      "slug": "task-breakdown",
-      "title": "任务拆解",
-      "description": "当用户有一个模糊目标，需要拆成步骤、依赖和完成标准时使用。",
-      "tags": [
-        "规划"
-      ],
-      "path": "skills/task-breakdown/SKILL.md"
-    },
-    {
-      "slug": "translate-review",
-      "title": "翻译校对",
-      "description": "当用户要求中英互译，或校对一段翻译是否准确、自然时使用。",
-      "tags": [
-        "翻译"
-      ],
-      "path": "skills/translate-review/SKILL.md"
     }
   ]
 }
