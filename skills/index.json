@@ -55,6 +55,16 @@
       "path": "skills/empirical-research/SKILL.md"
     },
     {
+      "slug": "premium-frontend",
+      "title": "高级前端",
+      "description": "当用户要做高级感的落地页、营销页、仪表盘打磨，或点名 Magic UI、Radix、Motion、拖拽上传、ECharts、Anime.js、命令面板、主题切换时使用。只装页面真正用到的库。不要一次装上八个，也不要用于修 bug、写接口或游戏玩法。",
+      "tags": [
+        "界面",
+        "前端"
+      ],
+      "path": "skills/premium-frontend/SKILL.md"
+    },
+    {
       "slug": "project-goals",
       "title": "项目目标",
       "description": "当目标还是「优化一下」或「做得更好」，需要写成可测量的核心指标和模块子目标时使用。指标和验收标准已经写明时不要用。",
