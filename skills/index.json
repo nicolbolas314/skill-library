@@ -15,6 +15,17 @@
       "path": "skills/anti-slop/SKILL.md"
     },
     {
+      "slug": "course-coach",
+      "title": "课件主线学习",
+      "description": "当用户按老师课件学习一门课，尤其是控制理论从第一章到最优控制，或说出复习 PPT、讲一下思路、我先自己做、画给我看看、学习进度、技能树时使用。用户只要最终答案、不走讲解，或请求与课程学习无关时不要用。",
+      "tags": [
+        "学习",
+        "课程",
+        "考试"
+      ],
+      "path": "skills/course-coach/SKILL.md"
+    },
+    {
       "slug": "design-principles",
       "title": "设计原则",
       "description": "当当前仓库还没有判断标准，需要从提交和被改掉的方案里提炼长期有效的设计原则时使用。用户已经指定改哪个文件时不要用。",
